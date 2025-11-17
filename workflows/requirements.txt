@@ -1,0 +1,7 @@
+pandas
+numpy
+requests
+rapidfuzz
+json
+dropbox
+psycopg[binary]

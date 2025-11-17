@@ -1,0 +1,266 @@
+{
+    "totalItems": 0,
+    "items": 
+    [
+        {
+            "requestType": "Funding",
+            "id": 3287,
+            "requestNumber": 645,
+            "submittedOn": "2019-08-15T18:44:22Z",
+            "approvedOn": "2019-08-15T19:44:22Z",
+            "approvedAmount": 132.5,
+            "submittedAmount": 155,
+            "subject": "Chess Club Party",
+            "description": "The Chess Club want to throw an awesome party.",
+            "reviewerMemo": "This request should not be approved for more than $100",
+            "status": "Unapproved",
+            "organization": {
+                "id": 762,
+                "name": "Society for The Promotion of Fancy Hats"
+            },
+            "approvedById": {
+                "communityMemberId": 0,
+                "accountId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+                "username": "string",
+                "campusEmail": "user@example.com",
+                "swipeCardIdentifier": "string"
+            },
+            "submittedById": {
+                "communityMemberId": 0,
+                "accountId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+                "username": "string",
+                "campusEmail": "user@example.com",
+                "swipeCardIdentifier": "string"
+            },
+            "financeAccountId": 816,
+            "categoryId": 645,
+            "stageId": 245,
+            "budgetRequest": {
+                "id": 814,
+                "name": "Chess Club 2019 Budget"
+            },
+            "budgetRequestLineItem": {
+                "id": 186,
+                "name": "Party Budget"
+            },
+            "autoApprove": false,
+            "payee": {
+                "firstName": "John",
+                "lastName": "Doe",
+                "street": "123 Main St.",
+                "street2": "Apt. #9",
+                "city": "Buffalo",
+                "state": "NY",
+                "zipCode": "14127"
+            }
+        },
+        {
+            "requestType": "Funding",
+            "id": 3288,
+            "requestNumber": 646,
+            "submittedOn": "2020-01-10T14:30:00Z",
+            "approvedOn": "2020-01-12T16:00:00Z",
+            "approvedAmount": 200.0,
+            "submittedAmount": 250.0,
+            "subject": "Robotics Club Workshop",
+            "description": "The Robotics Club is hosting a workshop on building drones.",
+            "reviewerMemo": "Approved with a reduced budget.",
+            "status": "Approved",
+            "organization": {
+                "id": 763,
+                "name": "Robotics Club"
+            },
+            "approvedById": {
+                "communityMemberId": 1,
+                "accountId": "4fa85f64-5717-4562-b3fc-2c963f66afa7",
+                "username": "admin",
+                "campusEmail": "admin@example.com",
+                "swipeCardIdentifier": "admin123"
+            },
+            "submittedById": {
+                "communityMemberId": 2,
+                "accountId": "5fa85f64-5717-4562-b3fc-2c963f66afa8",
+                "username": "student1",
+                "campusEmail": "student1@example.com",
+                "swipeCardIdentifier": "student123"
+            },
+            "financeAccountId": 817,
+            "categoryId": 646,
+            "stageId": 246,
+            "budgetRequest": {
+                "id": 815,
+                "name": "Robotics Club 2020 Budget"
+            },
+            "budgetRequestLineItem": {
+                "id": 187,
+                "name": "Workshop Supplies"
+            },
+            "autoApprove": false,
+            "payee": {
+                "firstName": "Alice",
+                "lastName": "Smith",
+                "street": "456 Elm St.",
+                "street2": "Suite 101",
+                "city": "Rochester",
+                "state": "NY",
+                "zipCode": "14623"
+            }
+        },
+        {
+            "requestType": "Funding",
+            "id": 3289,
+            "requestNumber": 647,
+            "submittedOn": "2021-05-20T10:15:00Z",
+            "approvedOn": "2021-05-22T12:30:00Z",
+            "approvedAmount": 500.0,
+            "submittedAmount": 600.0,
+            "subject": "Art Club Exhibition",
+            "description": "The Art Club is organizing an exhibition to showcase student artwork.",
+            "reviewerMemo": "Ensure proper documentation of expenses.",
+            "status": "Approved",
+            "organization": {
+                "id": 764,
+                "name": "Art Club"
+            },
+            "approvedById": {
+                "communityMemberId": 3,
+                "accountId": "6fa85f64-5717-4562-b3fc-2c963f66afa9",
+                "username": "reviewer1",
+                "campusEmail": "reviewer1@example.com",
+                "swipeCardIdentifier": "reviewer123"
+            },
+            "submittedById": {
+                "communityMemberId": 4,
+                "accountId": "7fa85f64-5717-4562-b3fc-2c963f66afaa",
+                "username": "student2",
+                "campusEmail": "student2@example.com",
+                "swipeCardIdentifier": "student456"
+            },
+            "financeAccountId": 818,
+            "categoryId": 647,
+            "stageId": 247,
+            "budgetRequest": {
+                "id": 816,
+                "name": "Art Club 2021 Budget"
+            },
+            "budgetRequestLineItem": {
+                "id": 188,
+                "name": "Exhibition Materials"
+            },
+            "autoApprove": true,
+            "payee": {
+                "firstName": "Bob",
+                "lastName": "Johnson",
+                "street": "789 Maple Ave.",
+                "street2": "",
+                "city": "Albany",
+                "state": "NY",
+                "zipCode": "12207"
+            }
+        },
+        {
+            "requestType": "Funding",
+            "id": 3290,
+            "requestNumber": 648,
+            "submittedOn": "2022-09-05T08:00:00Z",
+            "approvedOn": "2022-09-07T10:00:00Z",
+            "approvedAmount": 300.0,
+            "submittedAmount": 350.0,
+            "subject": "Music Festival",
+            "description": "The Music Club is organizing a festival featuring local bands.",
+            "reviewerMemo": "Budget needs to be revised.",
+            "status": "Unapproved",
+            "organization": {
+                "id": 765,
+                "name": "Music Club"
+            },
+            "approvedById": {
+                "communityMemberId": 5,
+                "accountId": "8fa85f64-5717-4562-b3fc-2c963f66afab",
+                "username": "admin2",
+                "campusEmail": "reviewer5@gatech.edu",
+                "swipeCardIdentifier": "admin456"
+            },
+            "submittedById": {
+                "communityMemberId": 6,
+                "accountId": "9fa85f64-5717-4562-b3fc-2c963f66afac",
+                "username": "student3",
+                "campusEmail": "student1@gatech.edu",
+                "swipeCardIdentifier": "student789"
+            },
+            "financeAccountId": 819,
+            "categoryId": 648,
+            "stageId": 248,
+            "budgetRequest": {
+                "id": 817,
+                "name": "Music Club 2022 Budget"
+            },
+            "budgetRequestLineItem": {
+                "id": 189,
+                "name": "Festival Costs"
+            },
+            "autoApprove": false,
+            "payee": {
+                "firstName": "Charlie",
+                "lastName": "Brown",
+                "street": "321 Oak St.",
+                "street2": "Building B",
+                "city": "Syracuse",
+                "state": "NY",
+                "zipCode": "13210"
+            }
+        },
+        {
+            "requestType": "Funding",
+            "id": 3291,
+            "requestNumber": 649,
+            "submittedOn": "2023-03-15T11:30:00Z",
+            "approvedOn": "2023-03-17T13:45:00Z",
+            "approvedAmount": 450.0,
+            "submittedAmount": 450.0,
+            "subject": "Debate Club Conference",
+            "description": "The Debate Club is attending a national conference.",
+            "reviewerMemo": "Approved in full.",
+            "status": "Approved",
+            "organization": {
+                "id": 766,
+                "name": "Debate Club"
+            },
+            "approvedById": {
+                "communityMemberId": 7,
+                "accountId": "10fa85f64-5717-4562-b3fc-2c963f66afad",
+                "username": "reviewer2",
+                "campusEmail": "reviewer2@gatech.edu",
+                "swipeCardIdentifier": "reviewer456"
+            },
+            "submittedById": {
+                "communityMemberId": 8,
+                "accountId": "11fa85f64-5717-4562-b3fc-2c963f66afae",
+                "username": "student4",
+                "campusEmail": "student4@gatech.edu",
+                "swipeCardIdentifier": "student012"
+            },
+            "financeAccountId": 820,
+            "categoryId": 649,
+            "stageId": 249,
+            "budgetRequest": {
+                "id": 818,
+                "name": "Debate Club 2023 Budget"
+            },
+            "budgetRequestLineItem": {
+                "id": 190,
+                "name": "Conference Fees"
+            },
+            "autoApprove": true,
+            "payee": {
+                "firstName": "David",
+                "lastName": "Williams",
+                "street": "654 Pine St.",
+                "street2": "Unit 5",
+                "city": "Ithaca",
+                "state": "NY",
+                "zipCode": "14850"
+            }
+        }
+    ]
+}
